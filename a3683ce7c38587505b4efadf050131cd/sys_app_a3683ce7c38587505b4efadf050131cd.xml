@@ -21,10 +21,10 @@
         <private>false</private>
         <restrict_table_access>false</restrict_table_access>
         <runtime_access_tracking>permissive</runtime_access_tracking>
-        <scope>x_snc_vehicles_api</scope>
+        <scope>x_2275649_vehicles_api</scope>
         <scoped_administration>false</scoped_administration>
         <short_description>Application to demonstrate Scripted REST APIs.</short_description>
-        <source>x_snc_vehicles_api</source>
+        <source>x_2275649_vehicles_api</source>
         <store_correlation_id/>
         <store_url/>
         <subscription_entitlement/>
