@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update>
-    <sys_ui_section caption="" section_id="77ab7ca3c3c587505b4efadf05013117" sys_domain="global" table="x_snc_vehicles_api_vehicle" version="3" view="">
+    <sys_ui_section caption="" section_id="77ab7ca3c3c587505b4efadf05013117" sys_domain="global" table="x_2275649_vehicles_api_vehicle" version="3" view="">
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>make</element>
             <position>0</position>
@@ -8,7 +8,7 @@
             <sys_id>be168d27c34987505b4efadf05013153</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
-            <sys_ui_section caption="NULL" display_value="" name="x_snc_vehicles_api_vehicle" sys_domain="global" view="Default view">77ab7ca3c3c587505b4efadf05013117</sys_ui_section>
+            <sys_ui_section caption="NULL" display_value="" name="x_2275649_vehicles_api_vehicle" sys_domain="global" view="Default view">77ab7ca3c3c587505b4efadf05013117</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-05-30 08:20:07</sys_updated_on>
             <sys_user/>
@@ -22,7 +22,7 @@
             <sys_id>3e168d27c34987505b4efadf05013155</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
-            <sys_ui_section caption="NULL" display_value="" name="x_snc_vehicles_api_vehicle" sys_domain="global" view="Default view">77ab7ca3c3c587505b4efadf05013117</sys_ui_section>
+            <sys_ui_section caption="NULL" display_value="" name="x_2275649_vehicles_api_vehicle" sys_domain="global" view="Default view">77ab7ca3c3c587505b4efadf05013117</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-05-30 08:20:07</sys_updated_on>
             <sys_user/>
@@ -36,7 +36,7 @@
             <sys_id>72168d27c34987505b4efadf05013163</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
-            <sys_ui_section caption="NULL" display_value="" name="x_snc_vehicles_api_vehicle" sys_domain="global" view="Default view">77ab7ca3c3c587505b4efadf05013117</sys_ui_section>
+            <sys_ui_section caption="NULL" display_value="" name="x_2275649_vehicles_api_vehicle" sys_domain="global" view="Default view">77ab7ca3c3c587505b4efadf05013117</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-05-30 08:20:07</sys_updated_on>
             <sys_user/>
@@ -50,7 +50,7 @@
             <sys_id>fe168d27c34987505b4efadf05013163</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
-            <sys_ui_section caption="NULL" display_value="" name="x_snc_vehicles_api_vehicle" sys_domain="global" view="Default view">77ab7ca3c3c587505b4efadf05013117</sys_ui_section>
+            <sys_ui_section caption="NULL" display_value="" name="x_2275649_vehicles_api_vehicle" sys_domain="global" view="Default view">77ab7ca3c3c587505b4efadf05013117</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-05-30 08:20:07</sys_updated_on>
             <sys_user/>
@@ -64,7 +64,7 @@
             <sys_id>7e168d27c34987505b4efadf05013164</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
-            <sys_ui_section caption="NULL" display_value="" name="x_snc_vehicles_api_vehicle" sys_domain="global" view="Default view">77ab7ca3c3c587505b4efadf05013117</sys_ui_section>
+            <sys_ui_section caption="NULL" display_value="" name="x_2275649_vehicles_api_vehicle" sys_domain="global" view="Default view">77ab7ca3c3c587505b4efadf05013117</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-05-30 08:20:07</sys_updated_on>
             <sys_user/>
@@ -78,7 +78,7 @@
             <sys_id>fa168d27c34987505b4efadf05013165</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
-            <sys_ui_section caption="NULL" display_value="" name="x_snc_vehicles_api_vehicle" sys_domain="global" view="Default view">77ab7ca3c3c587505b4efadf05013117</sys_ui_section>
+            <sys_ui_section caption="NULL" display_value="" name="x_2275649_vehicles_api_vehicle" sys_domain="global" view="Default view">77ab7ca3c3c587505b4efadf05013117</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-05-30 08:20:07</sys_updated_on>
             <sys_user/>
@@ -92,7 +92,7 @@
             <sys_id>4b168d27c34987505b4efadf05013166</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
-            <sys_ui_section caption="NULL" display_value="" name="x_snc_vehicles_api_vehicle" sys_domain="global" view="Default view">77ab7ca3c3c587505b4efadf05013117</sys_ui_section>
+            <sys_ui_section caption="NULL" display_value="" name="x_2275649_vehicles_api_vehicle" sys_domain="global" view="Default view">77ab7ca3c3c587505b4efadf05013117</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-05-30 08:20:07</sys_updated_on>
             <sys_user/>
@@ -106,7 +106,7 @@
             <sys_id>c7168d27c34987505b4efadf05013167</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
-            <sys_ui_section caption="NULL" display_value="" name="x_snc_vehicles_api_vehicle" sys_domain="global" view="Default view">77ab7ca3c3c587505b4efadf05013117</sys_ui_section>
+            <sys_ui_section caption="NULL" display_value="" name="x_2275649_vehicles_api_vehicle" sys_domain="global" view="Default view">77ab7ca3c3c587505b4efadf05013117</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-05-30 08:20:07</sys_updated_on>
             <sys_user/>
@@ -120,7 +120,7 @@
             <sys_id>47168d27c34987505b4efadf05013168</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
-            <sys_ui_section caption="NULL" display_value="" name="x_snc_vehicles_api_vehicle" sys_domain="global" view="Default view">77ab7ca3c3c587505b4efadf05013117</sys_ui_section>
+            <sys_ui_section caption="NULL" display_value="" name="x_2275649_vehicles_api_vehicle" sys_domain="global" view="Default view">77ab7ca3c3c587505b4efadf05013117</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-05-30 08:20:07</sys_updated_on>
             <sys_user/>
@@ -134,7 +134,7 @@
             <sys_id>c3168d27c34987505b4efadf05013169</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
-            <sys_ui_section caption="NULL" display_value="" name="x_snc_vehicles_api_vehicle" sys_domain="global" view="Default view">77ab7ca3c3c587505b4efadf05013117</sys_ui_section>
+            <sys_ui_section caption="NULL" display_value="" name="x_2275649_vehicles_api_vehicle" sys_domain="global" view="Default view">77ab7ca3c3c587505b4efadf05013117</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-05-30 08:20:08</sys_updated_on>
             <sys_user/>
@@ -148,7 +148,7 @@
             <sys_id>43168d27c34987505b4efadf0501316a</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
-            <sys_ui_section caption="NULL" display_value="" name="x_snc_vehicles_api_vehicle" sys_domain="global" view="Default view">77ab7ca3c3c587505b4efadf05013117</sys_ui_section>
+            <sys_ui_section caption="NULL" display_value="" name="x_2275649_vehicles_api_vehicle" sys_domain="global" view="Default view">77ab7ca3c3c587505b4efadf05013117</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-05-30 08:20:08</sys_updated_on>
             <sys_user/>
@@ -162,7 +162,7 @@
             <sys_id>cf168d27c34987505b4efadf0501316a</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
-            <sys_ui_section caption="NULL" display_value="" name="x_snc_vehicles_api_vehicle" sys_domain="global" view="Default view">77ab7ca3c3c587505b4efadf05013117</sys_ui_section>
+            <sys_ui_section caption="NULL" display_value="" name="x_2275649_vehicles_api_vehicle" sys_domain="global" view="Default view">77ab7ca3c3c587505b4efadf05013117</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-05-30 08:20:08</sys_updated_on>
             <sys_user/>
@@ -171,7 +171,7 @@
         <sys_ui_section action="INSERT_OR_UPDATE">
             <caption/>
             <header>false</header>
-            <name>x_snc_vehicles_api_vehicle</name>
+            <name>x_2275649_vehicles_api_vehicle</name>
             <roles/>
             <sys_class_name>sys_ui_section</sys_class_name>
             <sys_created_by>admin</sys_created_by>
@@ -180,9 +180,9 @@
             <sys_domain_path>/</sys_domain_path>
             <sys_id>77ab7ca3c3c587505b4efadf05013117</sys_id>
             <sys_mod_count>0</sys_mod_count>
-            <sys_name>x_snc_vehicles_api_vehicle</sys_name>
+            <sys_name>x_2275649_vehicles_api_vehicle</sys_name>
             <sys_overrides/>
-            <sys_package display_value="Vehicles API" source="x_snc_vehicles_api">a3683ce7c38587505b4efadf050131cd</sys_package>
+            <sys_package display_value="Vehicles API" source="x_2275649_vehicles_api">a3683ce7c38587505b4efadf050131cd</sys_package>
             <sys_policy/>
             <sys_scope display_value="Vehicles API">a3683ce7c38587505b4efadf050131cd</sys_scope>
             <sys_update_name>sys_ui_section_77ab7ca3c3c587505b4efadf05013117</sys_update_name>
