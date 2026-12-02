@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update>
-    <sys_ui_list parent="" relationship="" sys_domain="global" table="x_snc_vehicles_api_vehicle" version="2" view="">
+    <sys_ui_list parent="" relationship="" sys_domain="global" table="x_2275649_vehicles_api_vehicle" version="2" view="">
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
             <element>make</element>
-            <list_id display_value="x_snc_vehicles_api_vehicle" element="NULL" name="x_snc_vehicles_api_vehicle" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">32d40563c34987505b4efadf0501312d</list_id>
+            <list_id display_value="x_2275649_vehicles_api_vehicle" element="NULL" name="x_2275649_vehicles_api_vehicle" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">32d40563c34987505b4efadf0501312d</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>0</position>
@@ -18,7 +18,7 @@
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
             <element>model</element>
-            <list_id display_value="x_snc_vehicles_api_vehicle" element="NULL" name="x_snc_vehicles_api_vehicle" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">32d40563c34987505b4efadf0501312d</list_id>
+            <list_id display_value="x_2275649_vehicles_api_vehicle" element="NULL" name="x_2275649_vehicles_api_vehicle" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">32d40563c34987505b4efadf0501312d</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>1</position>
@@ -33,7 +33,7 @@
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
             <element>year</element>
-            <list_id display_value="x_snc_vehicles_api_vehicle" element="NULL" name="x_snc_vehicles_api_vehicle" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">32d40563c34987505b4efadf0501312d</list_id>
+            <list_id display_value="x_2275649_vehicles_api_vehicle" element="NULL" name="x_2275649_vehicles_api_vehicle" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">32d40563c34987505b4efadf0501312d</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>2</position>
@@ -48,7 +48,7 @@
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
             <element>vin</element>
-            <list_id display_value="x_snc_vehicles_api_vehicle" element="NULL" name="x_snc_vehicles_api_vehicle" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">32d40563c34987505b4efadf0501312d</list_id>
+            <list_id display_value="x_2275649_vehicles_api_vehicle" element="NULL" name="x_2275649_vehicles_api_vehicle" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">32d40563c34987505b4efadf0501312d</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>3</position>
@@ -63,7 +63,7 @@
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
             <element>city</element>
-            <list_id display_value="x_snc_vehicles_api_vehicle" element="NULL" name="x_snc_vehicles_api_vehicle" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">32d40563c34987505b4efadf0501312d</list_id>
+            <list_id display_value="x_2275649_vehicles_api_vehicle" element="NULL" name="x_2275649_vehicles_api_vehicle" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">32d40563c34987505b4efadf0501312d</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>4</position>
@@ -78,7 +78,7 @@
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
             <element>country</element>
-            <list_id display_value="x_snc_vehicles_api_vehicle" element="NULL" name="x_snc_vehicles_api_vehicle" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">32d40563c34987505b4efadf0501312d</list_id>
+            <list_id display_value="x_2275649_vehicles_api_vehicle" element="NULL" name="x_2275649_vehicles_api_vehicle" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">32d40563c34987505b4efadf0501312d</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>5</position>
@@ -95,7 +95,7 @@
             <element/>
             <max_value>false</max_value>
             <min_value>false</min_value>
-            <name>x_snc_vehicles_api_vehicle</name>
+            <name>x_2275649_vehicles_api_vehicle</name>
             <parent/>
             <position/>
             <relationship/>
@@ -107,11 +107,11 @@
             <sys_domain_path>/</sys_domain_path>
             <sys_id>32d40563c34987505b4efadf0501312d</sys_id>
             <sys_mod_count>0</sys_mod_count>
-            <sys_name>x_snc_vehicles_api_vehicle</sys_name>
-            <sys_package display_value="Vehicles API" source="x_snc_vehicles_api">a3683ce7c38587505b4efadf050131cd</sys_package>
+            <sys_name>x_2275649_vehicles_api_vehicle</sys_name>
+            <sys_package display_value="Vehicles API" source="x_2275649_vehicles_api">a3683ce7c38587505b4efadf050131cd</sys_package>
             <sys_policy/>
             <sys_scope display_value="Vehicles API">a3683ce7c38587505b4efadf050131cd</sys_scope>
-            <sys_update_name>sys_ui_list_x_snc_vehicles_api_vehicle_null</sys_update_name>
+            <sys_update_name>sys_ui_list_x_2275649_vehicles_api_vehicle_null</sys_update_name>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-05-30 08:14:39</sys_updated_on>
             <sys_user/>
