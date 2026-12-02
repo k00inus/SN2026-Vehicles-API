@@ -3,14 +3,14 @@
         <active>true</active>
         <consumes>application/json,application/xml,text/xml</consumes>
         <consumes_customized>false</consumes_customized>
-        <default_operation_uri>/api/x_snc_vehicles_api/vehicles_api/vehicle/{vin}</default_operation_uri>
+        <default_operation_uri>/api/x_2275649_vehicles_api/vehicles_api/vehicle/{vin}</default_operation_uri>
         <enforce_acl>84b7299997e20350126958900153af99</enforce_acl>
         <http_method>GET</http_method>
         <name>Get Vehicle (v2)</name>
         <operation_script><![CDATA[(function process(request, response) {
     var vin = request.pathParams.vin;
     
-    var gr = new GlideRecordSecure('x_snc_vehicles_api_vehicle');
+    var gr = new GlideRecordSecure('x_2275649_vehicles_api_vehicle');
     if (gr.get('vin', vin)) {
         return {
             make: gr.getValue('make'),
@@ -24,7 +24,7 @@
     response.setStatus(404);
     return { error: 'Vehicle not found' };
 })(request, response);]]></operation_script>
-        <operation_uri>/api/x_snc_vehicles_api/v2/vehicles_api/vehicle/{vin}</operation_uri>
+        <operation_uri>/api/x_2275649_vehicles_api/v2/vehicles_api/vehicle/{vin}</operation_uri>
         <produces>application/json,application/xml,text/xml</produces>
         <produces_customized>false</produces_customized>
         <relative_path>/vehicle/{vin}</relative_path>
@@ -40,7 +40,7 @@
         <sys_id>a453fedd97264350126958900153af53</sys_id>
         <sys_mod_count>3</sys_mod_count>
         <sys_name>Get Vehicle (v2)</sys_name>
-        <sys_package display_value="Vehicles API" source="x_snc_vehicles_api">a3683ce7c38587505b4efadf050131cd</sys_package>
+        <sys_package display_value="Vehicles API" source="x_2275649_vehicles_api">a3683ce7c38587505b4efadf050131cd</sys_package>
         <sys_policy/>
         <sys_scope display_value="Vehicles API">a3683ce7c38587505b4efadf050131cd</sys_scope>
         <sys_update_name>sys_ws_operation_a453fedd97264350126958900153af53</sys_update_name>
