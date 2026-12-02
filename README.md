@@ -1,6 +1,6 @@
 # Vehicles API – Scripted REST APIs in ServiceNow
 
-This repository contains the **Vehicles API** scoped application (`x_snc_vehicles_api`), the teaching app that accompanies the **Scripted REST APIs in ServiceNow** YouTube series. It's a deliberately simple application – a single `Vehicle` table with some demo data – that gives us something concrete to build an API around.
+This repository contains the **Vehicles API** scoped application (`x_2275649_vehicles_api`), the teaching app that accompanies the **Scripted REST APIs in ServiceNow** YouTube series. It's a deliberately simple application – a single `Vehicle` table with some demo data – that gives us something concrete to build an API around.
 
 You fork it, import it into your own ServiceNow **Personal Developer Instance (PDI)**, and follow along with the videos as we build, secure, and harden a Scripted REST API from scratch.
 
@@ -12,7 +12,7 @@ You fork it, import it into your own ServiceNow **Personal Developer Instance (P
 
 ## What the application contains
 
-- **One table** – `Vehicle` (`x_snc_vehicles_api_vehicle`) with the fields `make`, `model`, `year`, `vin`, `country`, and `city`.
+- **One table** – `Vehicle` (`x_2275649_vehicles_api_vehicle`) with the fields `make`, `model`, `year`, `vin`, `country`, and `city`.
 - **Demo data** – a small set of vehicle records so your API has something to query.
 - **Roles** – a few user and integration roles used later in the series when we apply access controls.
 
