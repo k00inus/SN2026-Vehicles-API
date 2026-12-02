@@ -8,7 +8,7 @@
         <federated_id>WgviqXVxSDf3FbeGv4yrHwCgf6YYgMjocHbxDVxKQtI=</federated_id>
         <grantable>true</grantable>
         <includes_roles/>
-        <name>x_snc_vehicles_api.user</name>
+        <name>x_2275649_vehicles_api.user</name>
         <scoped_admin>false</scoped_admin>
         <suffix>user</suffix>
         <sys_class_name>sys_user_role</sys_class_name>
@@ -16,8 +16,8 @@
         <sys_created_on>2026-05-30 07:20:22</sys_created_on>
         <sys_id>7f687ce7c38587505b4efadf05013162</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name>x_snc_vehicles_api.user</sys_name>
-        <sys_package display_value="Vehicles API" source="x_snc_vehicles_api">a3683ce7c38587505b4efadf050131cd</sys_package>
+        <sys_name>x_2275649_vehicles_api.user</sys_name>
+        <sys_package display_value="Vehicles API" source="x_2275649_vehicles_api">a3683ce7c38587505b4efadf050131cd</sys_package>
         <sys_policy/>
         <sys_scope display_value="Vehicles API">a3683ce7c38587505b4efadf050131cd</sys_scope>
         <sys_update_name>sys_user_role_7f687ce7c38587505b4efadf05013162</sys_update_name>
