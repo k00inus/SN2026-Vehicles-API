@@ -16,13 +16,13 @@
         <sys_id>f2d00127c30987505b4efadf050131a2</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name>All Vehicles</sys_name>
-        <sys_package display_value="Vehicles API" source="x_snc_vehicles_api">a3683ce7c38587505b4efadf050131cd</sys_package>
+        <sys_package display_value="Vehicles API" source="x_2275649_vehicles_api">a3683ce7c38587505b4efadf050131cd</sys_package>
         <sys_policy/>
         <sys_scope display_value="Vehicles API">a3683ce7c38587505b4efadf050131cd</sys_scope>
         <sys_update_name>sys_ui_module_f2d00127c30987505b4efadf050131a2</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
         <sys_updated_on>2026-05-30 07:58:33</sys_updated_on>
-        <table>x_snc_vehicles_api_vehicle</table>
+        <table>x_2275649_vehicles_api_vehicle</table>
         <uncancelable>false</uncancelable>
         <view_name/>
     </sys_ui_module>
@@ -33,7 +33,7 @@
         <instance_id>aec74fe32b7ade5c2fdcfcd2ce91bf64</instance_id>
         <instance_name>jnictraining</instance_name>
         <name>sys_ui_module_f2d00127c30987505b4efadf050131a2</name>
-        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_module"><sys_ui_module action="INSERT_OR_UPDATE"><active>true</active><application display_value="Vehicle Management">7260c5a3c30987505b4efadf050131a2</application><filter/><name>All Vehicles</name><order>100</order><path/><path_relative_to_root>false</path_relative_to_root><roles/><sys_class_name>sys_ui_module</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-05-30 07:58:33</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>f2d00127c30987505b4efadf050131a2</sys_id><sys_mod_count>0</sys_mod_count><sys_name>All Vehicles</sys_name><sys_package display_value="Vehicles API" source="x_snc_vehicles_api">a3683ce7c38587505b4efadf050131cd</sys_package><sys_policy/><sys_scope display_value="Vehicles API">a3683ce7c38587505b4efadf050131cd</sys_scope><sys_update_name>sys_ui_module_f2d00127c30987505b4efadf050131a2</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-05-30 07:58:33</sys_updated_on><table>x_snc_vehicles_api_vehicle</table><uncancelable>false</uncancelable><view_name/></sys_ui_module></record_update>]]></payload>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_module"><sys_ui_module action="INSERT_OR_UPDATE"><active>true</active><application display_value="Vehicle Management">7260c5a3c30987505b4efadf050131a2</application><filter/><name>All Vehicles</name><order>100</order><path/><path_relative_to_root>false</path_relative_to_root><roles/><sys_class_name>sys_ui_module</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-05-30 07:58:33</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>f2d00127c30987505b4efadf050131a2</sys_id><sys_mod_count>0</sys_mod_count><sys_name>All Vehicles</sys_name><sys_package display_value="Vehicles API" source="x_2275649_vehicles_api">a3683ce7c38587505b4efadf050131cd</sys_package><sys_policy/><sys_scope display_value="Vehicles API">a3683ce7c38587505b4efadf050131cd</sys_scope><sys_update_name>sys_ui_module_f2d00127c30987505b4efadf050131a2</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-05-30 07:58:33</sys_updated_on><table>x_2275649_vehicles_api_vehicle</table><uncancelable>false</uncancelable><view_name/></sys_ui_module></record_update>]]></payload>
         <payload_hash>2025097833</payload_hash>
         <record_name>All Vehicles</record_name>
         <reverted_from/>
@@ -61,7 +61,7 @@
         <sys_metadata>f2d00127c30987505b4efadf050131a2</sys_metadata>
         <sys_mod_count>0</sys_mod_count>
         <sys_name>All Vehicles</sys_name>
-        <sys_package display_value="Vehicles API" source="x_snc_vehicles_api">a3683ce7c38587505b4efadf050131cd</sys_package>
+        <sys_package display_value="Vehicles API" source="x_2275649_vehicles_api">a3683ce7c38587505b4efadf050131cd</sys_package>
         <sys_parent/>
         <sys_policy/>
         <sys_scope display_value="Vehicles API">a3683ce7c38587505b4efadf050131cd</sys_scope>
