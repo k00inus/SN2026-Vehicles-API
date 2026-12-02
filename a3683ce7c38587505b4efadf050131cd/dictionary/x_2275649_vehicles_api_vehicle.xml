@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
-    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="dbab3ca3c3c587505b4efadf05013142" label="Vehicle" max_length="40" name="x_snc_vehicles_api_vehicle" type="collection">
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="dbab3ca3c3c587505b4efadf05013142" label="Vehicle" max_length="40" name="x_2275649_vehicles_api_vehicle" type="collection">
         <element label="Model" max_length="40" name="model" type="string"/>
         <element label="City" max_length="50" name="city" type="string"/>
         <element label="Country" max_length="50" name="country" type="string"/>

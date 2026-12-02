@@ -6,7 +6,7 @@
         <sys_id>cf5e378cc311c3905c158e259901316d</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name>3a2e3b4cc311c3905c158e259901316b</sys_name>
-        <sys_package display_value="Vehicles API" source="x_snc_vehicles_api">a3683ce7c38587505b4efadf050131cd</sys_package>
+        <sys_package display_value="Vehicles API" source="x_2275649_vehicles_api">a3683ce7c38587505b4efadf050131cd</sys_package>
         <sys_policy/>
         <sys_scope display_value="Vehicles API">a3683ce7c38587505b4efadf050131cd</sys_scope>
         <sys_update_name>sys_ws_query_parameter_map_cf5e378cc311c3905c158e259901316d</sys_update_name>

@@ -4,7 +4,7 @@
         <license_condition/>
         <license_model>none</license_model>
         <license_roles/>
-        <name>x_snc_vehicles_api_vehicle</name>
+        <name>x_2275649_vehicles_api_vehicle</name>
         <op_delete>true</op_delete>
         <op_insert>true</op_insert>
         <op_update>true</op_update>
@@ -14,8 +14,8 @@
         <sys_created_on>2026-05-30 07:34:34</sys_created_on>
         <sys_id>a7ab3ca3c3c587505b4efadf050131ca</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name>x_snc_vehicles_api_vehicle</sys_name>
-        <sys_package display_value="Vehicles API" source="x_snc_vehicles_api">a3683ce7c38587505b4efadf050131cd</sys_package>
+        <sys_name>x_2275649_vehicles_api_vehicle</sys_name>
+        <sys_package display_value="Vehicles API" source="x_2275649_vehicles_api">a3683ce7c38587505b4efadf050131cd</sys_package>
         <sys_policy/>
         <sys_scope display_value="Vehicles API">a3683ce7c38587505b4efadf050131cd</sys_scope>
         <sys_update_name>ua_table_licensing_config_a7ab3ca3c3c587505b4efadf050131ca</sys_update_name>

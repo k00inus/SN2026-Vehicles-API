@@ -3,8 +3,8 @@
 Build a Scripted REST API using the ServiceNow Fluent SDK's `RestApi` function (imported from `@servicenow/sdk/core`).
 
 ## Context — assume this already exists
-- A scoped application already exists with scope `x_snc_vehicles_api`.
-- It contains a table named `x_snc_vehicles_api_vehicle` with the fields: `make`, `model`, `year`, `vin`, `country`, `city` (plus standard system fields).
+- A scoped application already exists with scope `x_2275649_vehicles_api`.
+- It contains a table named `x_2275649_vehicles_api_vehicle` with the fields: `make`, `model`, `year`, `vin`, `country`, `city` (plus standard system fields).
 - The table is already populated with demo records.
 - Do NOT create the application, the table, or any demo data. Only create the REST API and its resources.
 
@@ -29,7 +29,7 @@ It must have exactly six resources (routes). For each route, you MUST set the `p
 1. **Every route must include a `path` property.** Do not rely on method-only routing. The `{vin}` segment is a path parameter.
 2. For routes that read the VIN from the path, get it with `request.pathParams.vin`. For routes that read filter values from the query string, get them with `request.queryParams.<name>`.
 3. For routes that read a request body, get the already-parsed body with `request.body.data` (NOT `request.body.dataString` and NOT `global.JSON().decode()`).
-4. Query and modify the table with `GlideRecord` against `x_snc_vehicles_api_vehicle`.
+4. Query and modify the table with `GlideRecord` against `x_2275649_vehicles_api_vehicle`.
 5. Use inline scripts in each route's `script` property (do not split handlers into separate module files).
 6. Use `Now.ID[...]` for every `$id`.
 7. Multiple routes intentionally share a path (`/vehicle/{vin}` is used by GET, PATCH, PUT, and DELETE; `/vehicles` is used by GET and POST). This is correct — they are separate routes distinguished by HTTP method. Do not collapse or deduplicate them.
